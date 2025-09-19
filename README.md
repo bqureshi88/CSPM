@@ -1,5 +1,5 @@
 # Cloudsec
-Teksystems Assessment  
+CSPM Assessment  
 ## Part 1 Cybersecurity Scenario
 Task 1: Threat Intelligence Report
 	Types of Attacks:
